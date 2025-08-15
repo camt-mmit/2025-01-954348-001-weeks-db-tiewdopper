@@ -1,0 +1,164 @@
+:root {
+    font-family: sans-serif;
+    font-size: 16px;
+}
+
+table.app-cmp-data-list {
+    border-collapse: collapse;
+}
+
+table.app-cmp-data-list,
+table.app-cmp-data-list > * > tr > :is(th, td) {
+    border: 1px solid black;
+    padding: 5px;
+}
+
+
+
+/* line 13 =
+table.app-cmp-data-list > * > tr > th {
+    ---
+}
+
+table.app-cmp-data-list > * > tr > td {
+    ---
+}
+*/
+dl.app-cmp-data-detail {
+    display: grid;
+    grid-template-columns: auto 1fr;
+}
+
+dl.app-cmp-data-detail > dt {
+    display: flex;
+    flex-direction: row;
+
+    font-weight: bold;
+}
+
+dl.app-cmp-data-detail a{
+    text-decoration: none;
+}
+
+dl.app-cmp-data-detail a:hover{
+    text-decoration: underline;
+}
+dl.app-cmp-data-detail > dt::after {
+    content: "::";
+    padding-left: 1ch;
+    padding-right: 1ch;
+
+    margin-left: auto;
+}
+
+.app-cmp-product-image {
+    width: 64px;
+}
+
+#app-cmp-main-header,
+#app-cmp-main-footer {
+    text-align: center;
+}
+
+#app-cmp-main-header {
+    margin-bottom: 64px;
+}
+
+#app-cmp-main-content {
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+#app-cmp-main-footer {
+    margin-top: 64px;
+}
+
+
+/* Additional */
+.app-cmp-links {
+    margin: 0px;
+    padding: 0px;
+    list-style: none;
+
+    display: flex;
+    flex-direction: row;
+
+    justify-content: center;
+    align-items: stretch;
+    column-gap: 8px;
+
+    color: blue;
+    font-weight: bold;
+
+    &> * {
+        margin: 0px;
+        padding: 0px;
+        box-sizing: border-box;
+
+        border: 1px solid currentColor;
+        border-radius: 4px;
+    }
+
+    a{
+        display: block;
+        box-sizing: border-box;
+
+        padding: 0.5em 1ch 0.5em 1ch;
+        text-decoration: none;
+        color: inherit;
+
+        &:hover {
+            background-color: rgb(128, 128, 128,0.75);
+        }
+    }
+}
+
+
+
+.app-cmp-data-detail .answer{
+    text-decoration: underline;
+    text-decoration-style: double;
+}
+
+/* .app-cmp-data-detail dd , .app-cmp-data-detail i{ 
+    text-align: right;
+} */
+
+.app-cmp-search-form{
+    display: flex;
+    flex-direction: row;
+    align-items: stretch;
+    column-gap: 8px;
+    margin-bottom: 1em;
+}
+
+.app-cmp-search-form form{
+    display: block;
+    margin-top: 0em;
+    unicode-bidi: isolate;
+}
+
+.category-name-link{
+    display: inline-block;
+    box-sizing: border-box;
+    text-decoration: none;
+    color: blue;
+    background-color: rgba(128, 128, 128, 0.5);
+    border: 1px solid currentColor;
+    border-radius: 2px;
+}
+
+.category-name-link:hover{
+    background-color: rgba(128, 128, 128, 0.8);
+}
+
+.app-cmp-data-list .category-code-name a{
+    text-decoration: none;
+    color: orange;
+    font-weight: 700;
+}
+
+.app-cmp-data-list .category-code-name a:hover{
+    text-decoration: underline;
+}
